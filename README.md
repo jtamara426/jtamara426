@@ -5,196 +5,142 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Josetamara12">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=1000&color=21C55D&center=true&vCenter=true&width=700&height=70&lines=¡Hola%2C+bienvenid%40s+a+mi+repositorio+💻;Soy+Jose+Luis+Tamara%2C+desarrollador+Frontend+🌐;Apasionado+por+el+aprendizaje+;Y+la+innovación+continua+📚;">
+  <a href="https://github.com/jtamara426">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=1000&color=21C55D&center=true&vCenter=true&width=700&height=70&lines=Bienvenid%40s+a+mi+perfil+💻;Desarrollador+en+Grupo+Éxito+🏢;Automatización+y+optimización+de+procesos+⚙️;Soluciones+tecnológicas+para+el+negocio+📊;">
     </a>
 </p>
 
-
-[![GitHub followers](https://img.shields.io/github/followers/josetamara12?style=social)](https://github.com/Josetamara12)
+[![GitHub followers](https://img.shields.io/github/followers/jtamara426?style=social)](https://github.com/jtamara426)
 
 ---
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Sobre mí
 
-
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
 
 <br>
-¡Hola! Soy Jose Luis Tamara Martinez, un apasionado Desarrollador Frontend Junior, con experiencia práctica en soluciones institucionales y automatización de procesos.
 
-Durante mi paso por **Cosmo School Education S.A.S.**, diseñé flujos automatizados con **WhatsApp Business Flows**, integré bases de datos usando **Node.js y Glitch**, y refactoricé sitios con **React, Next.js y Contentful**. También he colaborado en la migración tecnológica de **Microsoft 365 a Google Workspace** y participado en proyectos personales como una plataforma de censos y otra de educación tipo UniTube.
+Soy **Jose Luis Tamara Martinez**, desarrollador de software con enfoque en **automatización de procesos, manejo de datos y soluciones empresariales**.
 
-Siempre estoy en constante formación y me encanta crear soluciones que aporten valor a las personas y las organizaciones.
+Actualmente hago parte de **Grupo Éxito**, donde participo en la creación de herramientas tecnológicas que optimizan procesos internos del área de Producto, reduciendo tareas manuales y mejorando la eficiencia operativa.
+
+Me enfoco en construir soluciones que generen impacto real en el negocio, combinando automatización, análisis de datos y desarrollo de software.
 
 ---
 
-### 💻 Habilidades Técnicas
+## 💼 Experiencia Actual
 
-- **Frontend**: HTML5, CSS3, JavaScript, React, Bootstrap, Next.js  
-- **Backend**: Node.js, Express.js, PHP, Laravel, ASP.NET, C#  
+### 🏢 Grupo Éxito  
+**Auxiliar de Servicios Retail (Enfoque Tecnológico)**  
+📅 Julio 2025 - Actualidad  
+
+- ⚙️ Automatización de procesos operativos (RPA básico)  
+- 🤖 Desarrollo de bots con **Python + Selenium (modo headless)**  
+- 📊 Procesamiento y análisis de datos con **Pandas**  
+- 📁 Manipulación de archivos en entornos Windows  
+- 🔄 Optimización de flujos de trabajo internos  
+- ⚡ Generación de ejecutables con **PyInstaller**  
+- 🧠 Implementación de buenas prácticas y control de errores  
+
+---
+
+## 🧠 Lo que he desarrollado
+
+- Automatizaciones empresariales para reducción de carga operativa  
+- Web scraping enfocado a extracción de información estratégica  
+- Herramientas internas para gestión y transformación de datos  
+- Macros avanzadas en **Excel (VBA)** para procesos masivos  
+- Integraciones entre sistemas y flujos automatizados  
+- Soluciones enfocadas en eficiencia y escalabilidad  
+
+---
+
+## 💻 Habilidades Técnicas
+
+- **Automatización & Data**: Python, Selenium, Pandas  
+- **Backend**: PHP, Laravel, Node.js, C#, Java  
+- **Frontend**: HTML5, CSS3, JavaScript, React, Bootstrap  
 - **Bases de Datos**: MySQL, SQL Server  
-- **Herramientas y otros**: Git, GitHub, Contentful, Google Workspace, Apps Script, Webhooks, WhatsApp Business API
+- **Otros**: VBA (Excel avanzado), AJAX, Fetch  
 
 ---
 
-### 🧰 Lenguajes y Herramientas
+## 🧰 Lenguajes y Herramientas
 <br>
 <div align="center">
-  <!-- Frontend -->
-  <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" alt="Next.js" width="40" height="40"/>
-  </a>
 
-  <!-- Backend -->
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40"/>
-  </a>
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-  </a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/ios-filled/50/fa314a/laravel.png" alt="Laravel" width="40" height="40"/>
-  </a>
-  <a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" alt="ASP.NET" width="40" height="40"/>
-  </a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
-  </a>
+<!-- Automatización -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40"/>
 
-  <!-- Bases de datos -->
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  </a>
-  <a href="https://www.microsoft.com/en-us/sql-server/" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/microsoft-sql-server.png" alt="SQL Server" width="40" height="40"/>
-  </a>
+<!-- Web -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/>
 
-  <!-- Herramientas y otros -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-  </a>
-  <a href="https://developers.google.com/apps-script" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_Apps_Script.svg" alt="Google Apps Script" width="40" height="40"/>
-  </a>
-  <a href="https://developers.facebook.com/docs/whatsapp" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/whatsapp-3.svg" alt="WhatsApp Business API" width="40" height="40"/>
-  </a>
-</p>
+<!-- Backend -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40"/>
+
+<!-- Bases de datos -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>
+<img src="https://img.icons8.com/color/48/000000/microsoft-sql-server.png" width="40" height="40"/>
+
+<!-- Herramientas -->
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40"/>
+
 </div>
 <br>
 
 ---
 
-### 🌱 Habilidades Blandas
+## 🌱 Habilidades Blandas
 
 - 🤝 Trabajo en equipo  
-- 💡 Resolución creativa de problemas  
-- 📈 Adaptabilidad y aprendizaje continuo  
-- 🗣️ Comunicación efectiva  
-- ⏱️ Gestión del tiempo y cumplimiento de objetivos
+- 💡 Pensamiento analítico  
+- 📈 Adaptabilidad  
+- 🧠 Resolución de problemas  
+- ⏱️ Enfoque en resultados  
 
 ---
 
-### 🚀 Áreas de Interés
+## 🚀 Enfoque Profesional
 
-- 🌐 Desarrollo web moderno  
-- 🤖 Inteligencia Artificial aplicada  
-- 🔒 Seguridad informática  
-- 📲 Automatización y soluciones en la nube
-
----
-
-### 🎯 Hobbies
-
-- 🛹 Skateboarding  
-- 🥾 Senderismo y montañismo  
-- 🎧 Escuchar podcasts tech  
-- 🎮 Videojuegos de estrategia  
-- 💬 Participar en meetups y comunidades tecnológicas
+- ⚙️ Automatización de procesos  
+- 📊 Ingeniería y análisis de datos  
+- 🏢 Soluciones empresariales  
+- 🤖 Inteligencia artificial aplicada  
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Josetamara12&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Josetamara12&layout=compact&langs_count=8&theme=algolia"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jtamara426&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jtamara426&layout=compact&langs_count=8&theme=algolia"/>
 </p>
 
 ---
 
-### 🤝 Conecta conmigo
+## 🤝 Conecta conmigo
 
 <p align="center">
 
-  <!-- GitHub -->
-  <a href="https://github.com/Josetamara12" target="_blank" style="margin: 0 10px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-  </a>
+<a href="https://github.com/jtamara426">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/>
+</a>
 
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/jose12-dev/" target="_blank" style="margin: 0 10px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
-  </a>
+<a href="https://www.linkedin.com/in/jose12-dev/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40"/>
+</a>
 
-  <!-- Gmail Universitario -->
-  <a href="mailto:jose.tamara426@pascualbravo.edu.co" target="_blank" style="margin: 0 10px;">
-    <img src="https://img.icons8.com/fluency/48/gmail.png" alt="Gmail" width="40" height="40"/>
-  </a>
-
-  <!-- Gmail Personal -->
-  <a href="mailto:j.tamara9508@gmail.com" target="_blank" style="margin: 0 10px;">
-    <img src="https://img.icons8.com/fluency/48/gmail.png" alt="Gmail Personal" width="40" height="40"/>
-  </a>
-
-  <!-- Outlook / Hotmail Personal-->
-  <a href="mailto:j.tamara1208@hotmail.com" target="_blank" style="margin: 0 10px;">
-    <img src="https://img.icons8.com/color/48/microsoft-outlook-2019.png" alt="Outlook" width="40" height="40"/>
-  </a>
-
-  <!-- Discord -->
-  <a href="https://discord.com/users/jose12dev" target="_blank" style="margin: 0 10px;">
-  <img src="https://img.icons8.com/color/48/discord-logo.png" alt="Discord" width="40" height="40"/>
-  </a>
-  
-  <!-- Blog -->
-  <a href="https://developmenttasks009500.blogspot.com" target="_blank" style="margin: 0 10px;">
-    <img src="https://img.icons8.com/color/48/blogger.png" alt="Blog" width="40" height="40"/>
-  </a>
-
-  <!-- Instagram -->
-  <a href="https://www.instagram.com/jose12dev/" target="_blank" style="margin: 0 10px;">
-    <img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" width="40" height="40"/>
-  </a>
+<a href="mailto:jose.tamara426@pascualbravo.edu.co">
+  <img src="https://img.icons8.com/fluency/48/gmail.png" width="40" height="40"/>
+</a>
 
 </p>
 
 ---
-
-
-
-
-
